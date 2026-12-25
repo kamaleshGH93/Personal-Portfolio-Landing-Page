@@ -3,18 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
+    <meta name="description" content="Kamalesh - Cyber Security Student and Aspiring Full Stack Developer Portfolio">
+    <title>Kamalesh | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Navigation -->
     <header>
-        <nav>
-            <h2>My Portfolio</h2>
-            <ul>
+        <nav class="navbar">
+            <a href="#home" class="logo">Kamalesh<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -22,58 +28,173 @@
 
     <main>
 
-        <section id="about">
-            <h1>Hi, I am [Your Name]</h1>
-            <h2>Web Developer</h2>
-            <p>
-                I am a passionate learner interested in
-                web development. I enjoy creating simple,
-                attractive and user-friendly websites.
-            </p>
-        </section>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-        <section id="skills">
-            <h2>My Skills</h2>
-            <ul class="cards">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-                <li>Responsive Design</li>
-                <li>GitHub</li>
-            </ul>
-        </section>
+                <h1>Hi, I'm <span>Kamalesh</span></h1>
 
-        <section id="projects">
-            <h2>My Projects</h2>
+                <h2>Cyber Security Student & Aspiring Full Stack Developer</h2>
 
-            <div class="project-card">
-                <h3>To-Do List App</h3>
-                <p>A simple application to manage daily tasks.</p>
-            </div>
+                <p class="hero-description">
+                    I am passionate about technology, cybersecurity
+                    and web development. I enjoy learning new technologies
+                    and creating useful, user-friendly websites.
+                </p>
 
-            <div class="project-card">
-                <h3>Unit Converter</h3>
-                <p>An application to convert length, weight and temperature.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Email: yourname@gmail.com</p>
-            <p>
-                GitHub:
-                <a href="https://github.com/">Visit my GitHub</a>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who Am I?</h3>
+
+                    <p>
+                        I am Kamalesh, a B.E. Cyber Security student
+                        interested in Full Stack Development and
+                        information security.
+                    </p>
+
+                    <p>
+                        I am currently developing my programming
+                        knowledge and improving my technical skills
+                        through practical projects.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled developer
+                        and build innovative, secure and responsive
+                        web applications.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <p class="section-description">
+                Technologies I am learning and practising.
             </p>
-            <p>
-                LinkedIn:
-                <a href="https://www.linkedin.com/">Visit my LinkedIn</a>
+
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">React.js</div>
+                <div class="skill-card">GitHub</div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 01</div>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A responsive personal portfolio website
+                        created using HTML5 and CSS3 to showcase
+                        my introduction, skills, projects and
+                        contact information.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+
+                    <a href="https://github.com/kamaleshGH93/Personal-Portfolio-Landing-Page"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project →
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 02</div>
+
+                    <h3>To-Do List Application</h3>
+
+                    <p>
+                        A task management application designed
+                        to help users organise their daily activities,
+                        add tasks and track their progress.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <p class="project-note">
+                        Project description – add your completed
+                        application link when available.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <h2 class="section-title">My <span>Education</span></h2>
+
+            <div class="education-card">
+                <h3>Bachelor of Engineering – Cyber Security</h3>
+
+                <p>KPR Institute of Engineering and Technology</p>
+
+                <p>Currently pursuing undergraduate studies.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <p class="section-description">
+                Feel free to connect with me for collaboration
+                and professional opportunities.
             </p>
+
+            <div class="contact-links">
+                <a href="mailto:YOUR_EMAIL@example.com">Email Me</a>
+
+                <a href="https://github.com/kamaleshGH93"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="YOUR_LINKEDIN_PROFILE_URL"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </div>
         </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
-        <p>© 2026 My Personal Portfolio. All rights reserved.</p>
+        <p>© 2026 Kamalesh. All Rights Reserved.</p>
+        <p>Designed and developed using HTML5 & CSS3.</p>
     </footer>
 
 </body>
